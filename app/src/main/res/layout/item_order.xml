@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="16dp"
+    android:layout_marginEnd="16dp"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/order_id_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Order #1235"
+            android:textColor="@android:color/black"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/status_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:background="@drawable/bg_order_pending"
+            android:paddingStart="12dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="12dp"
+            android:paddingBottom="4dp"
+            android:text="Pending"
+            android:textColor="#FFA000"
+            android:textSize="12sp" />
+
+        <ImageView
+            android:id="@+id/date_icon"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_below="@+id/order_id_text"
+            android:layout_marginTop="8dp"
+            android:src="@drawable/ic_date" />
+
+        <TextView
+            android:id="@+id/date_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@+id/date_icon"
+            android:layout_alignBottom="@+id/date_icon"
+            android:layout_marginStart="8dp"
+            android:layout_toEndOf="@+id/date_icon"
+            android:gravity="center_vertical"
+            android:text="Dec 16, 2024" />
+
+        <TextView
+            android:id="@+id/from_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/date_icon"
+            android:layout_marginTop="4dp"
+            android:text="From: Rahul Verma" />
+
+        <ImageView
+            android:id="@+id/items_icon"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_below="@+id/from_text"
+            android:layout_marginTop="4dp"
+            android:src="@drawable/ic_items" />
+
+        <TextView
+            android:id="@+id/items_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@+id/items_icon"
+            android:layout_alignBottom="@+id/items_icon"
+            android:layout_marginStart="8dp"
+            android:layout_toEndOf="@+id/items_icon"
+            android:gravity="center_vertical"
+            android:text="5 items" />
+
+        <TextView
+            android:id="@+id/total_amount_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/items_icon"
+            android:layout_marginTop="12dp"
+            android:text="Total Amount" />
+
+        <TextView
+            android:id="@+id/total_amount_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@+id/total_amount_label"
+            android:layout_alignBottom="@+id/total_amount_label"
+            android:layout_alignParentEnd="true"
+            android:text="₹ 450"
+            android:textColor="#2E7D32"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+    </RelativeLayout>
+
+</com.google.android.material.card.MaterialCardView>

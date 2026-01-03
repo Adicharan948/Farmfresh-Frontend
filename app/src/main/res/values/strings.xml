@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">FarmFresh</string>
+    <string name="tagline">Fresh from the farm, to your table.</string>
+    <string-array name="specialities_array">
+        <item>Organic</item>
+        <item>Vegetables</item>
+        <item>Fruits</item>
+        <item>Dairy</item>
+        <item>Poultry</item>
+        <item>Grains</item>
+    </string-array>
+</resources>

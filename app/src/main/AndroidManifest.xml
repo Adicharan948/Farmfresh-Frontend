@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.farmfresh">
+
+    <!-- 🔐 REQUIRED PERMISSIONS -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <!-- Android 12 and below -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <!-- Android 13+ -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <application
+        android:allowBackup="true"
+        android:usesCleartextTraffic="true"
+        android:icon="@drawable/_35"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.MaterialComponents.Light.NoActionBar">
+
+        <!-- 🚀 SPLASH -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 🎭 ROLE -->
+        <activity android:name=".RoleActivity" />
+
+        <!-- 🔐 AUTH -->
+        <activity android:name=".LoginActivity" />
+        <activity android:name=".ConsumerLoginActivity" />
+        <activity android:name=".SignupActivity" />
+        <activity android:name=".ConsumerSignupActivity" />
+        <activity android:name=".VerifyOtpActivity" />
+        <activity android:name=".ForgotPasswordActivity" />
+        <activity android:name=".ForgotOtpVerifyActivity" />
+        <activity android:name=".ResetPasswordActivity" />
+
+        <!-- 🌱 FARMER -->
+        <activity android:name=".FarmDetailsActivity" />
+        <activity android:name=".FarmSpecialitiesActivity" />
+        <activity android:name=".FarmPhotosActivity" />
+        <activity android:name=".FarmerDashboardActivity" />
+        <activity android:name=".AddProductActivity" />
+        <activity android:name=".EditProfileActivity" />
+        <activity android:name=".ProductsActivity" />
+        <activity android:name=".SelectCategoryActivity" />
+        <activity android:name=".OrdersActivity" />
+        <activity android:name=".ProductDetailsActivity" />
+        <activity android:name=".ProductPhotosActivity" />
+        <activity android:name=".ProductInventoryActivity" />
+        <activity android:name=".RatingsReviewsActivity" />
+
+        <!-- 🛒 CONSUMER -->
+        <activity android:name=".ConsumerDashboardActivity" />
+        <activity android:name=".ProfileActivity" />
+        <activity android:name=".ConsumerEditProfileActivity" />
+        <activity android:name=".AddressBookActivity" />
+        <activity android:name=".AddAddressActivity" />
+        <activity android:name=".NotificationsActivity" />
+        <activity android:name=".MyFavoritesActivity" />
+        <activity android:name=".ConsumerProductsActivity" />
+        <activity android:name=".ShopByCategoryActivity" />
+        <activity android:name=".CategoryProductsActivity" />
+        <activity android:name=".ProductListActivity" />
+        <activity android:name=".ConsumerProductDetailsActivity" />
+        <activity android:name=".CartActivity" />
+
+    </application>
+
+</manifest>
